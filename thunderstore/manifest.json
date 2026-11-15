@@ -1,6 +1,6 @@
 {
   "name": "FOVPlus",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/thereisnouser/stonewards-fov-plus",
   "description": "Extend Stonewards' built-in FOV slider from 100° to 150°. Native controls, no extra UI or hotkeys, client-side only.",
   "dependencies": [

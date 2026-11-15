@@ -10,9 +10,9 @@ namespace StonewardsFOVPlus
     {
         private const string PluginGuid = "com.stonewardsmods.fovplus";
         private const string PluginName = "FOVPlus";
-        private const string PluginVersion = "0.1.1";
+        private const string PluginVersion = "0.1.2";
 
-        // Stonewards 0.2.3 normally exposes a 60–100 degree SliderInt.
+        // The native game normally exposes a 60–100 degree SliderInt.
         // The original value is stored in GameSettingsData.fpsFOV and applied
         // to the Cinemachine camera by FPSCameraController without further clamping.
         private const int ExtendedMaximumFov = 150;

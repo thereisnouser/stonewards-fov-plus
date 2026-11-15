@@ -1,5 +1,11 @@
 # FOVPlus Changelog
 
+## 0.1.2
+
+- Updated GitHub and Thunderstore descriptions to the shared documentation standard.
+- Simplified installation instructions and removed outdated game-version notes.
+- No gameplay changes; the native FOV slider still supports up to 150°.
+
 ## 0.1.1
 
 - Refreshed GitHub and Thunderstore descriptions with the shared thereisnouser mod standard.
