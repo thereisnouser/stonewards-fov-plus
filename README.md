@@ -22,9 +22,11 @@ The mod works automatically; there are no additional settings or keybinds.
 
 ### Mod manager
 
-Install [FOVPlus](https://thunderstore.io/c/stonewards/p/thereisnouser/FOVPlus/) using **r2modman** or another compatible Thunderstore mod manager, then launch Stonewards through **Start modded**. The mod manager installs the declared **BepInExPack 5** dependency.
+Install [FOVPlus](https://thunderstore.io/c/stonewards/p/thereisnouser/FOVPlus/) using **r2modman** or another compatible Thunderstore mod manager, then launch Stonewards through **Start modded**. The package declares **BepInExPack 5** as a dependency.
 
 If you have an old **FOVControl** development build installed, disable or remove it to avoid duplicate patches.
+
+## 🛠️ Development
 
 ### Build from source
 
@@ -44,7 +46,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build-and-install.ps1 `
 
 Replace the example game directory and profile path with your actual locations. Close the game before installing a locally built plugin.
 
-## 🛠️ Development
+### Implementation
 
 FOVPlus is a **BepInEx 5** plugin targeting **.NET Standard 2.1**. A Harmony postfix raises the value returned by `GameSettingsControllerSO.get_FPSFovMax()` to at least 150; the game continues to manage the settings slider, camera, and saved FOV.
 
